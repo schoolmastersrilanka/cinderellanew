@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "image_id": "pg002003_im003",
+      "reasoning": "A complete illustrated scene showing a house, trees, and three characters (family) with multiple distinct elements and clear narrative/educational context from the story.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg002003_im006",
+      "reasoning": "A detailed illustration with multiple characters (stepmother and children) and an interior setting (furniture, window, clock). Even though the speech bubble is blank, the image itself conveys story context and character relationships.",
+      "is_meaningful": true
+    }
+  ]
+}

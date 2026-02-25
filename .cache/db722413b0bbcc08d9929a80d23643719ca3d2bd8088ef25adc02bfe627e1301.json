@@ -1,0 +1,14 @@
+{
+  "captions": [
+    {
+      "image_id": "pg010011_im013",
+      "reasoning": "The image shows a fairy godmother flying and using a wand to cast magic over several mice, while Cinderella stands watching; the setting is outdoors near trees and a distant castle. The caption should mention the key action: the spell transforming the mice, and Cinderella observing.",
+      "caption": "Fairy godmother waves her wand, surrounding six mice with sparkling magic as Cinderella watches nearby in the garden."
+    },
+    {
+      "image_id": "pg010011_im015",
+      "reasoning": "The image shows the fairy godmother above, with a completed transformation: a fancy carriage, six horses pulling it, and several footmen in uniform standing behind; a castle is in the background. The caption should focus on the magical results: the carriage, horses, and attendants ready to go.",
+      "caption": "A pink carriage stands ready with six horses and smartly dressed footmen, while the fairy godmother hovers above, wand raised."
+    }
+  ]
+}

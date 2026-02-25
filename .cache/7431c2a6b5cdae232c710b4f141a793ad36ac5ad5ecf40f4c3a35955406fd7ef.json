@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "image_id": "pg024025_im004",
+      "reasoning": "This is a complete, detailed illustration showing a scene (a prince/royal figure placing a slipper on a seated girl). It has clear characters, objects, and narrative context relevant to the story, not just decorative shapes or background.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg024025_im005",
+      "reasoning": "This is a detailed full illustration of a fairy godmother using a wand to transform a princess-like figure, with visible magical effects. It contains distinct characters and action central to the narrative/educational content of the page.",
+      "is_meaningful": true
+    }
+  ]
+}

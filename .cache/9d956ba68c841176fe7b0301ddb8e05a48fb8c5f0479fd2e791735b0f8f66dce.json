@@ -1,0 +1,16 @@
+{
+  "images": [
+    {
+      "image_id": "pg024025_im004",
+      "reasoning": "The extracted image shows a single cohesive illustration (Cinderella seated and a prince kneeling with a slipper). The large blank rounded rectangle at the top appears to be a text/caption area rather than a separate standalone figure, and there are no clear gutters or boundaries indicating multiple independent images.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg024025_im005",
+      "reasoning": "The extracted image contains one unified illustration (fairy godmother casting magic over Cinderella). All elements are part of the same scene with no separable panels or distinct sub-figures arranged in a grid/sequence.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

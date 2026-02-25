@@ -1,0 +1,14 @@
+{
+  "captions": [
+    {
+      "image_id": "pg024025_im004",
+      "reasoning": "The image shows a key plot moment: Cinderella seated while the Prince kneels and fits a glass slipper on her foot, indicating the slipper fits her. Include posture, action, and the glass slipper without extra background text.",
+      "caption": "Cinderella sits on a purple chair as the Prince kneels and gently slips the glass slipper onto her foot."
+    },
+    {
+      "image_id": "pg024025_im005",
+      "reasoning": "The image shows magical transformation: fairy godmother hovering with wings and wand, casting sparkling magic over Cinderella, who is dressed as a princess in a blue gown with a tiara. Mention the wand, sparkles, and transformed dress.",
+      "caption": "Fairy godmother hovers with a wand, sending sparkling magic around Cinderella as she appears in a blue ball gown with a tiara."
+    }
+  ]
+}

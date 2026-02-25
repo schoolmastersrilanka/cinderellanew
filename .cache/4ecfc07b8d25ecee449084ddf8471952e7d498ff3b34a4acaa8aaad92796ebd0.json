@@ -1,0 +1,19 @@
+{
+  "reasoning": "The page is a story reading spread with narrative paragraphs accompanied by two separate illustrations (family scene and stepmother/stepsisters scene), plus footer credits and page numbers. This fits a text-and-images reading section.",
+  "sections": [
+    {
+      "section_type": "text_and_images",
+      "part_ids": [
+        "pg002003_gp001",
+        "pg002003_gp002",
+        "pg002003_gp003",
+        "pg002003_gp004",
+        "pg002003_im003",
+        "pg002003_im006"
+      ],
+      "background_color": "#87bde5",
+      "text_color": "#000000",
+      "page_number": 2
+    }
+  ]
+}

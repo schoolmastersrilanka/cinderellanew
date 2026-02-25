@@ -1,0 +1,19 @@
+{
+  "reasoning": "The pages focus on Cinderella attending the ball with her godmother’s warning to leave before twelve, and Cinderella leaving on time when the clock is close to twelve. A key comprehension point is the time limit and her punctuality.",
+  "question": "What time did Cinderella have to leave the ball by?",
+  "options": [
+    {
+      "text": "1) Midnight",
+      "explanation": "✅ Correct! Her godmother warned her to leave before the clock struck twelve (midnight)."
+    },
+    {
+      "text": "2) Three-quarters past eleven",
+      "explanation": "❌ Not quite. That is the time Cinderella heard the clock, but she still had to leave by twelve."
+    },
+    {
+      "text": "3) Morning",
+      "explanation": "❌ Try again. The warning was not to stay until morning, but to leave before twelve o’clock at night."
+    }
+  ],
+  "answer_index": 0
+}

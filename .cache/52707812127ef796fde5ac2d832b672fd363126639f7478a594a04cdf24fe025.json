@@ -1,0 +1,35 @@
+{
+  "reasoning": "The provided image shows a two-page spread: Page 18 on the left and Page 19 on the right. The user asked for page 18 only, so I extracted all visible text from the left page area, including the speech-bubble narrative text and the footer elements (public domain label, illustrator credit, page number, and website).",
+  "groups": [
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "Although she seemed to be tired, her sisters, instead of showing pity, teased her with glowing accounts of the splendid scene they had just left, and spoke particularly of the beautiful Princess."
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "other",
+          "text": "PUBLIC DOMAIN"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "Illustrated by Salma Gull"
+        },
+        {
+          "text_type": "page_number",
+          "text": "Page 18"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "www.abbythepup.com"
+        }
+      ]
+    }
+  ]
+}

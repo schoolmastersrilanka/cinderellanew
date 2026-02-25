@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "image_id": "pg012013_im003",
+      "reasoning": "A full, detailed story illustration showing multiple distinct elements (fairy godmother with wand and magic effects, princess in gown, landscape, castle). It conveys narrative/educational content tied to the text rather than being a small decorative fragment.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg012013_im005",
+      "reasoning": "A complete, detailed scene illustration with clear characters and objects (princess, fairy godmother, glass slippers, background setting). It supports the textbook story content and is not an empty or purely decorative crop.",
+      "is_meaningful": true
+    }
+  ]
+}

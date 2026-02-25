@@ -1,0 +1,35 @@
+{
+  "reasoning": "The image shows a two-page spread: left is Page 4 and right is Page 5. Since the user requested extraction for page 4, I extracted all visible text on the left page only, including the story text bubble and the footer/credits line with the public domain mark. I did not include the right page’s story text or footer.",
+  "groups": [
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "But she bore all her troubles with patience, not even complaining to her father, and, in spite of her hard toil, she grew more lovely in face and figure every year."
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "standalone_text",
+          "text": "PUBLIC DOMAIN"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "Illustrated by Salma Gull"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "Page 4"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "www.abbythepup.com"
+        }
+      ]
+    }
+  ]
+}

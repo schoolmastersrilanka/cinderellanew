@@ -1,0 +1,57 @@
+{
+  "reasoning": "The image shows a two-page spread: left page labeled Page 12 and right page labeled Page 13. Each page has a speech-bubble paragraph at the top and a footer line with credits/website plus the page number. I extracted all visible text in reading order and grouped by page into paragraph (main story text) and list (footer items).",
+  "groups": [
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "When all these things had been done, the kind godmother touching her with her wand, changed her worn-out clothes into a beautiful ball-dress embroidered with pearls and silver."
+        }
+      ]
+    },
+    {
+      "group_type": "list",
+      "texts": [
+        {
+          "text_type": "book_metadata",
+          "text": "Illustrated by Salma Gull"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "www.abbythepup.com"
+        },
+        {
+          "text_type": "page_number",
+          "text": "Page 12"
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "She then gave her a pair of glass slippers, that is, they were woven of the most delicate spun-glass, fine as the web of a spider."
+        }
+      ]
+    },
+    {
+      "group_type": "list",
+      "texts": [
+        {
+          "text_type": "book_metadata",
+          "text": "Illustrated by Salma Gull"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "www.abbythepup.com"
+        },
+        {
+          "text_type": "page_number",
+          "text": "Page 13"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "reasoning": "This spread is a narrative reading page from the Cinderella story, with two paragraph text blocks and multiple supporting illustrations across the two pages. It is best classified as a text-and-images section rather than an activity or front/back matter.",
+  "sections": [
+    {
+      "section_type": "text_and_images",
+      "part_ids": [
+        "pg014015_gp001",
+        "pg014015_gp002",
+        "pg014015_gp003",
+        "pg014015_gp004",
+        "pg014015_im013",
+        "pg014015_im016"
+      ],
+      "background_color": "#6fb3d8",
+      "text_color": "#000000",
+      "page_number": 14
+    }
+  ]
+}

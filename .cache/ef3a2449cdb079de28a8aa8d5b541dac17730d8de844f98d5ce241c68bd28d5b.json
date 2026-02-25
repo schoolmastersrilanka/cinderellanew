@@ -1,0 +1,77 @@
+{
+  "reasoning": "Two-page spread image shows Page 2 on left and Page 3 on right. Extract all visible text from both pages in reading order, including footer credits, website, and page numbers. Main story text appears in speech-bubble style text boxes; footers repeat similar metadata. A small 'PUBLIC DOMAIN' label appears near the bottom of each page.",
+  "groups": [
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "There was, many years ago, a gentleman who had a charming lady for his wife."
+        },
+        {
+          "text_type": "section_text",
+          "text": "They had one daughter only, who was very dutiful to her parents."
+        },
+        {
+          "text_type": "section_text",
+          "text": "But while she was still very young, her mamma died, to the grief of her husband and daughter."
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "book_metadata",
+          "text": "PUBLIC DOMAIN"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "Illustrated by Salma Gull"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "Page 2"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "www.abbythepup.com"
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "After a time, the little girl’s papa married another lady."
+        },
+        {
+          "text_type": "section_text",
+          "text": "Now this lady was proud and haughty, and had two grown-up daughters as disagreeable as herself; so the poor girl found everything at home changed for the worse."
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "book_metadata",
+          "text": "PUBLIC DOMAIN"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "Illustrated by Salma Gull"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "Page 3"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "www.abbythepup.com"
+        }
+      ]
+    }
+  ]
+}

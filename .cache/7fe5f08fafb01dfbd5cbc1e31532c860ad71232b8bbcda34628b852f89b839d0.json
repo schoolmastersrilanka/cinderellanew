@@ -1,0 +1,69 @@
+{
+  "reasoning": "The image shows a two-page spread: left page 22 and right page 23. I extracted all visible text from both pages in reading order, grouping each page’s story text as a paragraph, and each footer line (including the PUBLIC DOMAIN label, illustrator credit, page number, and website) as its own group. Sentence boundaries are preserved within paragraphs.",
+  "groups": [
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "In her haste she dropped one of her glass slippers, and reached home, out of breath, with none of her godmother’s fairy gifts but one glass slipper."
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "footer_text",
+          "text": "PUBLIC DOMAIN"
+        },
+        {
+          "text_type": "footer_text",
+          "text": "Illustrated by Salma Gull"
+        },
+        {
+          "text_type": "page_number",
+          "text": "Page 22"
+        },
+        {
+          "text_type": "footer_text",
+          "text": "www.abbythepup.com"
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "When her sisters arrived after the ball, they spoke in terms of rapture of the unknown Princess, and told Cinderella about the little glass slipper she had dropped, and how the Prince picked it up."
+        },
+        {
+          "text_type": "section_text",
+          "text": "It was evident to all the Court that the Prince was determined if possible, to find out the owner of the slipper; and a few days afterwards a royal herald proclaimed that the King’s son would marry her whose foot the glass slipper should be found exactly to fit."
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "footer_text",
+          "text": "PUBLIC DOMAIN"
+        },
+        {
+          "text_type": "footer_text",
+          "text": "Illustrated by Salma Gull"
+        },
+        {
+          "text_type": "page_number",
+          "text": "Page 23"
+        },
+        {
+          "text_type": "footer_text",
+          "text": "www.abbythepup.com"
+        }
+      ]
+    }
+  ]
+}

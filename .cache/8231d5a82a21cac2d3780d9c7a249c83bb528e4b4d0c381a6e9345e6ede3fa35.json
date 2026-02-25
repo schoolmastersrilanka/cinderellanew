@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "image_id": "pg016017_im003",
+      "reasoning": "The image is a clear illustration of an ornate wall clock with visible numbers and hands indicating a specific time. It is complete, detailed, and conveys educational content related to telling time.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg016017_im012",
+      "reasoning": "The image is a detailed narrative illustration showing multiple characters (Cinderella and a fairy godmother), along with a room setting (door, window, fireplace) and an empty text box area. The scene is complete and meaningful for story/context comprehension rather than being a decorative fragment.",
+      "is_meaningful": true
+    }
+  ]
+}

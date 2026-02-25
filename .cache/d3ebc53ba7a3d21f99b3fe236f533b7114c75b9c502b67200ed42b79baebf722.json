@@ -1,0 +1,16 @@
+{
+  "reasoning": "This page is a storybook front cover: it has the title “CINDERELLA,” an illustrator credit, and a full-page illustrative cover image with no instructional body text or activities.",
+  "sections": [
+    {
+      "section_type": "front_cover",
+      "part_ids": [
+        "pg001_gp001",
+        "pg001_gp002",
+        "pg001_im002"
+      ],
+      "background_color": "#74b6d8",
+      "text_color": "#000000",
+      "page_number": null
+    }
+  ]
+}

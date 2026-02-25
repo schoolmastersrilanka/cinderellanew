@@ -1,0 +1,16 @@
+{
+  "images": [
+    {
+      "image_id": "pg014015_im013",
+      "reasoning": "This extracted image is a single cohesive illustration (Cinderella coach scene) with one continuous background and integrated elements (speech/text box, characters, landscape). There are no clear gutters/whitespace boundaries indicating multiple independent figures composited together.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg014015_im016",
+      "reasoning": "This extracted image is a single cohesive illustration (Cinderella and prince at the palace/steps). Although there are some blank/black areas due to extraction/transparency and a white rectangle area (likely where text overlay was), the visible elements form one unified scene rather than multiple distinct standalone images arranged in a grid/sequence.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

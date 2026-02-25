@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "image_id": "pg010011_im002",
+      "reasoning": "Only a partial pink curved shape with no context or identifiable complete object; appears to be a cropped decorative fragment.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg010011_im003",
+      "reasoning": "Simple crown-like decorative silhouette without labels, text, or instructional content; functions as ornamentation rather than educational material.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg010011_im004",
+      "reasoning": "Ornamental flourish/divider line with no informational content; purely decorative.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg010011_im005",
+      "reasoning": "Tiny brown textured fragment, heavily cropped and not recognizable as a complete object; no educational value on its own.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg010011_im006",
+      "reasoning": "Tiny brown textured fragment, heavily cropped and not recognizable as a complete object; no educational value on its own.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg010011_im007",
+      "reasoning": "Tiny brown textured fragment, heavily cropped and not recognizable as a complete object; no educational value on its own.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg010011_im008",
+      "reasoning": "Tiny brown textured fragment, heavily cropped and not recognizable as a complete object; no educational value on its own.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg010011_im009",
+      "reasoning": "Small horizontal brown textured strip with no context; looks like a minor decorative/cropped piece.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg010011_im010",
+      "reasoning": "Small horizontal brown textured strip with no context; looks like a minor decorative/cropped piece.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg010011_im012",
+      "reasoning": "Repeated ornamental flourish/divider; decorative element without instructional information.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg010011_im013",
+      "reasoning": "Full illustrated story scene (fairy, girl, mice transformation, background setting) with clear narrative/reading context; meaningful visual content supporting the textbook story.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg010011_im015",
+      "reasoning": "Full illustrated story scene (fairy, horses, carriage, characters) supporting narrative comprehension; detailed and contextually meaningful.",
+      "is_meaningful": true
+    }
+  ]
+}

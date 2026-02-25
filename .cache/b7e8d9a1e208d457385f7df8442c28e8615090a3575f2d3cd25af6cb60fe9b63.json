@@ -1,0 +1,77 @@
+{
+  "reasoning": "The image shows a two-page spread (Page 10 on the left, Page 11 on the right). I extracted all visible text in reading order, including the story text inside speech/text boxes and the footer/credit lines at the bottom of each page, plus the small “PUBLIC DOMAIN” label next to the icon.",
+  "groups": [
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "Afterwards, the old lady peeped into the mouse-trap, where she found six mice."
+        },
+        {
+          "text_type": "section_text",
+          "text": "She tapped them lightly with her wand, and each mouse became a fine horse."
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "other",
+          "text": "PUBLIC DOMAIN"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "Illustrated by Salma Gull"
+        },
+        {
+          "text_type": "page_number",
+          "text": "Page 10"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "www.abbythepup.com"
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "The rat-trap contained two large rats; one of these she turned into a coachman, and the other into a postilion."
+        },
+        {
+          "text_type": "section_text",
+          "text": "The old lady then told Cinderella to go into the garden and seek for half-a-dozen lizards."
+        },
+        {
+          "text_type": "section_text",
+          "text": "These she changed into six footmen, dressed in the gayest livery."
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "other",
+          "text": "PUBLIC DOMAIN"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "Illustrated by Salma Gull"
+        },
+        {
+          "text_type": "page_number",
+          "text": "Page 11"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "www.abbythepup.com"
+        }
+      ]
+    }
+  ]
+}

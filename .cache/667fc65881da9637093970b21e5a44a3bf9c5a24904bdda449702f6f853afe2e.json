@@ -1,0 +1,10 @@
+{
+  "images": [
+    {
+      "image_id": "pg001_im002",
+      "reasoning": "The extracted image is a single cohesive illustration (Cinderella character in a landscape with title cloud and castle) intended as one unified cover-style scene. There are no distinct, separable sub-images arranged in a grid/row/column; all elements are part of one composition despite the black background/knockout areas from extraction.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

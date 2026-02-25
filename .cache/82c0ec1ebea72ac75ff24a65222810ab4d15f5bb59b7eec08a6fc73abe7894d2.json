@@ -1,0 +1,18 @@
+{
+  "reasoning": "This spread is a narrative reading section from a story (Cinderella) with paragraph text on both pages and a prominent illustration. It is not an activity or front/back matter. The page numbers 6 and 7 are visible; using the first visible page number for the section.",
+  "sections": [
+    {
+      "section_type": "text_and_single_image",
+      "part_ids": [
+        "pg006007_gp001",
+        "pg006007_gp002",
+        "pg006007_gp003",
+        "pg006007_gp004",
+        "pg006007_im005"
+      ],
+      "background_color": "#66bde2",
+      "text_color": "#000000",
+      "page_number": 6
+    }
+  ]
+}

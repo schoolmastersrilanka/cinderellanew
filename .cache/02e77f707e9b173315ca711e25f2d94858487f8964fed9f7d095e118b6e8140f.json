@@ -1,0 +1,17 @@
+{
+  "reasoning": "This spread is a narrative reading from the Cinderella story with two illustrative scenes (Cinderella running and the prince with the slipper) plus paragraph text in speech-bubble style. Overall it is best classified as text with multiple images.",
+  "sections": [
+    {
+      "section_type": "text_and_images",
+      "part_ids": [
+        "pg022023_gp001",
+        "pg022023_gp003",
+        "pg022023_im003",
+        "pg022023_im004"
+      ],
+      "background_color": "#a978b3",
+      "text_color": "#000000",
+      "page_number": 22
+    }
+  ]
+}

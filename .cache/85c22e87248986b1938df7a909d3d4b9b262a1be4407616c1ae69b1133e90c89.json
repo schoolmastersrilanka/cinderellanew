@@ -1,0 +1,18 @@
+{
+  "reasoning": "This page is a story spread with narrative paragraphs and multiple illustrations (a clock and Cinderella with her godmother), so the overall section is best classified as text_and_images.",
+  "sections": [
+    {
+      "section_type": "text_and_images",
+      "part_ids": [
+        "pg016017_gp001",
+        "pg016017_gp002",
+        "pg016017_gp004",
+        "pg016017_im003",
+        "pg016017_im012"
+      ],
+      "background_color": "#7b5a67",
+      "text_color": "#000000",
+      "page_number": 16
+    }
+  ]
+}

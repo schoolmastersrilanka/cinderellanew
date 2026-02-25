@@ -1,0 +1,16 @@
+{
+  "reasoning": "The page is a story reading page featuring a narrative sentence accompanied by a single large illustration; credits/footer text is also present. This best fits a text-and-single-image reading section.",
+  "sections": [
+    {
+      "section_type": "text_and_single_image",
+      "part_ids": [
+        "pg026_gp001",
+        "pg026_gp002",
+        "pg026_im002"
+      ],
+      "background_color": "#c68fb0",
+      "text_color": "#000000",
+      "page_number": 26
+    }
+  ]
+}

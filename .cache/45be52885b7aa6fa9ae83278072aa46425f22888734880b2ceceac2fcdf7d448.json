@@ -1,0 +1,35 @@
+{
+  "reasoning": "Extracted all visible text from the page in top-to-bottom reading order, including the main story sentence in the speech-box area and the footer credits/URL/page number plus the small “PUBLIC DOMAIN” label.",
+  "groups": [
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "A short time after, she was married to the Prince, to the intense gratification of the whole Court."
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "book_metadata",
+          "text": "PUBLIC DOMAIN"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "Illustrated by Salma Gull"
+        },
+        {
+          "text_type": "page_number",
+          "text": "Page 26"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "www.abbythepup.com"
+        }
+      ]
+    }
+  ]
+}

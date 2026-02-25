@@ -1,0 +1,10 @@
+{
+  "images": [
+    {
+      "image_id": "pg006007_im005",
+      "reasoning": "The extracted image is a single cohesive story illustration (fairy, Cinderella, landscape, castle) with an integrated empty text box area. There are no clear gutters, panels, or separate figures arranged as independent images; all elements belong to one unified scene.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

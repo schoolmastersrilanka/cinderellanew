@@ -1,0 +1,22 @@
+{
+  "reasoning": "This page is a narrative reading spread from Cinderella with two main illustrations (ballroom scene and Cinderella with a clock) alongside story paragraphs and small credit/page footer text, so it fits a reading section with multiple images.",
+  "sections": [
+    {
+      "section_type": "text_and_images",
+      "part_ids": [
+        "pg020021_gp001",
+        "pg020021_gp002",
+        "pg020021_gp003",
+        "pg020021_gp004",
+        "pg020021_gp005",
+        "pg020021_gp006",
+        "pg020021_gp007",
+        "pg020021_im003",
+        "pg020021_im004"
+      ],
+      "background_color": "#8c5470",
+      "text_color": "#000000",
+      "page_number": 21
+    }
+  ]
+}

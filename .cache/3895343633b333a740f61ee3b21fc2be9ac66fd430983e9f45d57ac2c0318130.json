@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "image_id": "pg004005_im003",
+      "reasoning": "A complete, detailed illustration showing a character (a maid) holding a mop in an interior room with furniture and a fireplace. The scene is coherent and conveys narrative context (domestic work/setting), not just a decorative fragment.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg004005_im004",
+      "reasoning": "A detailed, complete illustration of a grand hall with architectural arches, banners, drapery, and multiple guards lined along a carpeted aisle. This is a coherent scene that supports the story context and is more than simple decoration.",
+      "is_meaningful": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "image_id": "pg006007_im003",
+      "reasoning": "This is a partial background illustration showing scenery elements (tree canopy, mountains, and part of a castle) plus an empty text box area. It lacks complete characters/actions and appears to be a cropped decorative/background layer rather than standalone educational content.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg006007_im005",
+      "reasoning": "This is a complete illustrated story scene with clear characters (a fairy with a wand and Cinderella crying) and a recognizable setting. Even though the text box is blank, the illustration conveys narrative content and is detailed and self-contained.",
+      "is_meaningful": true
+    }
+  ]
+}

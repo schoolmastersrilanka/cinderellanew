@@ -1,0 +1,17 @@
+{
+  "reasoning": "This spread is a narrative reading page from a story, combining paragraph text with multiple illustrations (Cinderella-like scene and a palace hall). It is not an activity or reference page. Page numbers visible are 4 and 5; use the first visible page number for the section.",
+  "sections": [
+    {
+      "section_type": "text_and_images",
+      "part_ids": [
+        "pg004005_gp001",
+        "pg004005_gp002",
+        "pg004005_im003",
+        "pg004005_im004"
+      ],
+      "background_color": "#8b7262",
+      "text_color": "#000000",
+      "page_number": 4
+    }
+  ]
+}

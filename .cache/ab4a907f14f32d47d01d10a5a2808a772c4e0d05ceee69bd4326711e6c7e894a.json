@@ -1,0 +1,10 @@
+{
+  "images": [
+    {
+      "image_id": "pg026_im002",
+      "reasoning": "The extracted image shows a single cohesive illustration (a bride and prince with background architectural elements). There are no distinct panels, separate figures, or multiple standalone diagrams arranged with gutters/whitespace; all elements are part of one unified scene.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

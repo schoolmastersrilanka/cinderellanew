@@ -1,0 +1,160 @@
+{
+  "reasoning": "The provided image shows a two-page spread. The user requested page 20, but page 21 text is also visible; per instructions, extract ALL visible text from the image and group it in reading order. I separated the narrative text blocks (speech-bubble style) from footer/credit text and also captured the clock face numerals and the small “PUBLIC DOMAIN” label.",
+  "groups": [
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "The next evening the two sisters went to the ball, and Cinderella also, who was still more splendidly dressed than before."
+        },
+        {
+          "text_type": "section_text",
+          "text": "Her enjoyment was even greater than at the first ball, and she was so occupied with the Prince’s tender sayings that she was not so quick in marking the progress of time."
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "To her alarm she heard the clock strike twelve."
+        },
+        {
+          "text_type": "section_text",
+          "text": "She fled from the ballroom; but in a moment the coach changed again to a pumpkin, the horses to mice, the coachman and postilion to rats, the footmen to lizards, and Cinderella’s beautiful dress to her old shabby clothes."
+        }
+      ]
+    },
+    {
+      "group_type": "list",
+      "texts": [
+        {
+          "text_type": "image_associated_text",
+          "text": "12"
+        },
+        {
+          "text_type": "image_associated_text",
+          "text": "11"
+        },
+        {
+          "text_type": "image_associated_text",
+          "text": "10"
+        },
+        {
+          "text_type": "image_associated_text",
+          "text": "9"
+        },
+        {
+          "text_type": "image_associated_text",
+          "text": "8"
+        },
+        {
+          "text_type": "image_associated_text",
+          "text": "7"
+        },
+        {
+          "text_type": "image_associated_text",
+          "text": "6"
+        },
+        {
+          "text_type": "image_associated_text",
+          "text": "5"
+        },
+        {
+          "text_type": "image_associated_text",
+          "text": "4"
+        },
+        {
+          "text_type": "image_associated_text",
+          "text": "3"
+        },
+        {
+          "text_type": "image_associated_text",
+          "text": "2"
+        },
+        {
+          "text_type": "image_associated_text",
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "book_metadata",
+          "text": "Illustrated by Salma Gull"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "www.abbythepup.com"
+        },
+        {
+          "text_type": "page_number",
+          "text": "Page 20"
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "book_metadata",
+          "text": "Illustrated by Salma Gull"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "www.abbythepup.com"
+        },
+        {
+          "text_type": "page_number",
+          "text": "Page 21"
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "image_associated_text",
+          "text": "PUBLIC DOMAIN"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "Illustrated by Salma Gull"
+        },
+        {
+          "text_type": "page_number",
+          "text": "Page 20"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "www.abbythepup.com"
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "image_associated_text",
+          "text": "PUBLIC DOMAIN"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "Illustrated by Salma Gull"
+        },
+        {
+          "text_type": "page_number",
+          "text": "Page 21"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "www.abbythepup.com"
+        }
+      ]
+    }
+  ]
+}

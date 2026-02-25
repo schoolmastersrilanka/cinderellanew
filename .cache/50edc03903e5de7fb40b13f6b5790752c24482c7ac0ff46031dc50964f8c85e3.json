@@ -1,0 +1,16 @@
+{
+  "images": [
+    {
+      "image_id": "pg008009_im013",
+      "reasoning": "The extracted image shows a single cohesive illustrated scene (fairy, Cinderella, pumpkin, landscape) with an empty text bubble area. There are no distinct panels, separate figures, or independent sub-images separated by gutters/whitespace; all elements belong to one unified illustration.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg008009_im016",
+      "reasoning": "This is a single cohesive illustrated scene (same setting with fairy, Cinderella, and a transformed carriage) with an empty text box area. There are no multiple independent images arranged in a grid/row/column; it is one unified illustration.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

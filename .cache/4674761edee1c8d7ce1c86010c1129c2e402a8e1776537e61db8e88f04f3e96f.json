@@ -1,0 +1,14 @@
+{
+  "captions": [
+    {
+      "image_id": "pg004005_im003",
+      "reasoning": "The image shows Cinderella doing housework indoors: she holds a mop, stands near a wooden bucket, with a fireplace and door behind her, conveying her hard work and patience.",
+      "caption": "Cinderella in a blue dress and white apron mops the wooden floor beside a bucket, with a fire burning in the hearth behind her."
+    },
+    {
+      "image_id": "pg004005_im004",
+      "reasoning": "The image shows a grand palace hall prepared for a ball: tall arched ceiling, hanging banners with red hearts, draped red fabric, and rows of uniformed guards holding trumpets along a carpeted aisle.",
+      "caption": "Grand palace hall decorated with heart banners and red drapes, as trumpet-holding guards line a long carpeted aisle for the royal ball."
+    }
+  ]
+}

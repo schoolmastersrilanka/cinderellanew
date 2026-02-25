@@ -1,0 +1,85 @@
+{
+  "reasoning": "The image shows a two-page spread: left page is Page 24 and right page is Page 25. I extracted all visible text in reading order (left-to-right, top-to-bottom), including story text in speech-bubble boxes and the footer credits/website/page numbers on both pages, plus the small “PUBLIC DOMAIN” label.",
+  "groups": [
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "This proclamation caused a great sensation."
+        },
+        {
+          "text_type": "section_text",
+          "text": "Ladies of all ranks were permitted to make a trial of the slipper; but it was of no use."
+        },
+        {
+          "text_type": "section_text",
+          "text": "Cinderella now said, “Let me try—perhaps it may fit me.”"
+        },
+        {
+          "text_type": "section_text",
+          "text": "It slipped on in a moment."
+        },
+        {
+          "text_type": "section_text",
+          "text": "Great was the vexation of the two sisters at this; but what was their astonishment when Cinderella took the fellow slipper out of her pocket!"
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "book_metadata",
+          "text": "Illustrated by Salma Gull"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "Page 24"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "www.abbythepup.com"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "PUBLIC DOMAIN"
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "At that moment the godmother appeared, and touched Cinderella’s clothes with her wand."
+        },
+        {
+          "text_type": "section_text",
+          "text": "Her sisters then saw that she was the beautiful lady they had met at the ball, and, throwing themselves at her feet, craved her forgiveness."
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "book_metadata",
+          "text": "Illustrated by Salma Gull"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "Page 25"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "www.abbythepup.com"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "PUBLIC DOMAIN"
+        }
+      ]
+    }
+  ]
+}

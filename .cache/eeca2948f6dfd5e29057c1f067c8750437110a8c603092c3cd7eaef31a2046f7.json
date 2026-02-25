@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "image_id": "pg026_im002",
+      "reasoning": "This is a complete, detailed illustration showing two characters (a bride and a prince) in wedding attire with clear objects and context (bouquet, clothing details, architectural window shapes, floor perspective lines). It conveys narrative/educational content from the story rather than being a simple decorative fragment.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg026_im003",
+      "reasoning": "This image is just a partial decorative border/edge shape with no characters, objects, labels, or informational diagram content. It appears to be a cropped background element from the page layout.",
+      "is_meaningful": false
+    }
+  ]
+}

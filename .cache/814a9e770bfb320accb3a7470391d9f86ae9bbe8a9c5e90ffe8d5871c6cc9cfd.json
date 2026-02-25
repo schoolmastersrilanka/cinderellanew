@@ -1,0 +1,16 @@
+{
+  "images": [
+    {
+      "image_id": "pg004005_im003",
+      "reasoning": "This extracted image is a single cohesive illustration (Cinderella in a room) with integrated background elements and a text box area that is part of the same scene. There are no separate framed figures, panels, or distinct standalone images separated by gutters/whitespace.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg004005_im004",
+      "reasoning": "This extracted image is a single cohesive illustration (ballroom/hall scene) with a single integrated composition and one text box area at the top. There are no multiple independent figures/diagrams arranged in a grid or separated by clear gutters that would indicate composited sub-images.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

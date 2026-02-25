@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "image_id": "pg014015_im001",
+      "reasoning": "This is only a partial curved pink shape on a blank background, likely a cropped decorative/graphic fragment without identifiable subject or educational content.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg014015_im002",
+      "reasoning": "A simple pink crown silhouette/icon on a plain background. It functions as a small decorative element and does not convey standalone educational information.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg014015_im003",
+      "reasoning": "A stylized ornamental flourish (pink swirls) used as a divider/decoration; no instructional content or complete diagram.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg014015_im004",
+      "reasoning": "Tiny textured brown fragment on a large blank background; too small and cropped to represent a meaningful object or concept.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg014015_im005",
+      "reasoning": "Another small brown textured fragment, likely part of a larger illustration; not interpretable on its own.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg014015_im006",
+      "reasoning": "Small isolated brown shape fragment with no context or complete elements; appears to be an extraction artifact.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg014015_im007",
+      "reasoning": "Small cropped brown textured piece; not a complete or informative illustration.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg014015_im008",
+      "reasoning": "A narrow orange strip/rectangle fragment on a blank background; likely part of a border or object detail, not meaningful alone.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg014015_im009",
+      "reasoning": "A narrow dark red strip/rectangle fragment; appears to be a minor piece of a larger graphic with no standalone content.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg014015_im011",
+      "reasoning": "Same ornamental flourish/divider motif as earlier, presented alone; purely decorative and not educational.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg014015_im013",
+      "reasoning": "A full, detailed story illustration (fairy godmother, carriage, horses, guards, landscape) that conveys narrative content and context from the textbook page.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg014015_im016",
+      "reasoning": "A detailed illustration of characters (Cinderella and prince) in a ballroom/stair setting; a complete scene with clear narrative/educational relevance to the story.",
+      "is_meaningful": true
+    }
+  ]
+}

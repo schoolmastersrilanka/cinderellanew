@@ -1,0 +1,19 @@
+{
+  "reasoning": "The pages show Cinderella’s godmother using a magic wand to transform everyday animals and objects into things needed for a grand trip: pumpkin to coach, mice to horses, rats to coachman and postilion, lizards to footmen, and Cinderella’s clothes into a ball-dress with glass slippers. A key comprehension point is understanding what the wand does (changes things).",
+  "question": "What did Cinderella’s godmother use to change things into a coach and horses?",
+  "options": [
+    {
+      "text": "1) A broom",
+      "explanation": "❌ A broom is for sweeping, not for making magic changes in the story."
+    },
+    {
+      "text": "2) A wand",
+      "explanation": "✅ Correct! The godmother tapped and struck things with her wand to change them."
+    },
+    {
+      "text": "3) A mirror",
+      "explanation": "❌ A mirror is for looking at yourself, not for turning animals and pumpkins into new things."
+    }
+  ],
+  "answer_index": 1
+}

@@ -1,0 +1,81 @@
+{
+  "reasoning": "The image shows a two-page spread: left is Page 6 and right is Page 7. I extracted all visible text on both pages in reading order, including story text inside speech boxes, footer credits, website, and page numbers. No additional headings or metadata beyond illustration credit, public domain mark text, site URL, and page numbers are visible.",
+  "groups": [
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "At last the happy day arrived."
+        },
+        {
+          "text_type": "section_text",
+          "text": "The two proud sisters set off in high spirits."
+        },
+        {
+          "text_type": "section_text",
+          "text": "Cinderella followed them with her eyes until the coach was out of sight."
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "book_metadata",
+          "text": "Illustrated by Salma Gull"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "www.abbythepup.com"
+        },
+        {
+          "text_type": "page_number",
+          "text": "Page 6"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "PUBLIC DOMAIN"
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "She then began to cry bitterly."
+        },
+        {
+          "text_type": "section_text",
+          "text": "While she was sobbing, her godmother, who was a Fairy, appeared before her."
+        },
+        {
+          "text_type": "section_text",
+          "text": "“Cinderella,” said the Fairy, “I am your godmother, and for the sake of your dear mamma I am come to cheer you up, so dry your tears; you shall go to the grand ball tonight, but you must do just as I bid you.”"
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "book_metadata",
+          "text": "PUBLIC DOMAIN"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "Illustrated by Salma Gull"
+        },
+        {
+          "text_type": "page_number",
+          "text": "Page 7"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "www.abbythepup.com"
+        }
+      ]
+    }
+  ]
+}

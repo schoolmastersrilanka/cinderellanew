@@ -1,0 +1,14 @@
+{
+  "captions": [
+    {
+      "image_id": "pg022023_im003",
+      "reasoning": "The image shows Cinderella in a blue ball gown and tiara near tall palace windows. A glass slipper is on the floor beside her, suggesting she has dropped it while hurrying away, and her posture looks startled and hurried.",
+      "caption": "Cinderella in a blue ball gown hurries away, looking back in alarm as a glass slipper lies on the floor near the palace windows."
+    },
+    {
+      "image_id": "pg022023_im004",
+      "reasoning": "The image shows the Prince in a red uniform with a crown, kneeling near tall windows and holding a glass slipper in his hands, indicating he has picked up the slipper Cinderella left behind.",
+      "caption": "The Prince kneels and carefully picks up the glass slipper, holding it in both hands."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "reasoning": "The page is a cover/title page with a large main title at the top and an illustrator credit at the bottom. No other visible text appears in the illustration.",
+  "groups": [
+    {
+      "group_type": "heading",
+      "texts": [
+        {
+          "text_type": "book_title",
+          "text": "CINDERELLA"
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "book_author",
+          "text": "Illustrated By Salma Gull"
+        }
+      ]
+    }
+  ]
+}

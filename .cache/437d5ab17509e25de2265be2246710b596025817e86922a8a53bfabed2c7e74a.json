@@ -1,0 +1,19 @@
+{
+  "reasoning": "This is a story reading spread from Cinderella with two narrative paragraphs and two supporting illustrations; no questions or activity prompts are present. Therefore, the best fit is a reading section with multiple images.",
+  "sections": [
+    {
+      "section_type": "text_and_images",
+      "part_ids": [
+        "pg024025_gp001",
+        "pg024025_gp002",
+        "pg024025_gp003",
+        "pg024025_gp004",
+        "pg024025_im004",
+        "pg024025_im005"
+      ],
+      "background_color": "#f3a093",
+      "text_color": "#000000",
+      "page_number": 24
+    }
+  ]
+}

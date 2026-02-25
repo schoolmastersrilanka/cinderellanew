@@ -1,0 +1,19 @@
+{
+  "reasoning": "The key idea across these pages is that Cinderella’s magic ends at midnight, she drops a glass slipper, and the Prince uses the slipper to find the girl it fits, leading to Cinderella being recognised. A clear comprehension check is why the Prince searched for the slipper’s owner.",
+  "question": "Why did the Prince want to find the owner of the glass slipper?",
+  "options": [
+    {
+      "text": "1) To return it to the girl it fitted",
+      "explanation": "✅ Correct! The Prince planned to marry the girl whose foot the glass slipper fitted exactly, so he needed to find its owner."
+    },
+    {
+      "text": "2) To sell it for money",
+      "explanation": "❌ Not quite. The story says the Prince used the slipper to find the girl, not to sell it."
+    },
+    {
+      "text": "3) To give it to Cinderella’s sisters",
+      "explanation": "❌ Not quite. The sisters tried the slipper, but the Prince was looking for the true owner, not giving it to them."
+    }
+  ],
+  "answer_index": 0
+}

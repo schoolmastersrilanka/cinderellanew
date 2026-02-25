@@ -1,0 +1,64 @@
+{
+  "images": [
+    {
+      "image_id": "pg008009_im002",
+      "reasoning": "Only a small cropped pink shape with no complete object/scene; appears to be a fragment of an illustration (likely hair/outline) without educational content.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg008009_im003",
+      "reasoning": "A single simplified pink silhouette (looks like a crown/shape) on a blank background; decorative icon-like element with no instructional diagram or context.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg008009_im004",
+      "reasoning": "Decorative flourish/scrollwork line element isolated on white; no labels, data, or concept being taught.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg008009_im005",
+      "reasoning": "Tiny cropped brown sliver/texture fragment without recognizable complete object; likely part of a larger illustration.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg008009_im006",
+      "reasoning": "Tiny cropped brown fragment similar to a partial object edge; not interpretable on its own.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg008009_im007",
+      "reasoning": "Another small cropped brown fragment; no complete meaningful content.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg008009_im008",
+      "reasoning": "Small cropped brown sliver; appears to be a repeated fragment from the page art, not a standalone meaningful figure.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg008009_im009",
+      "reasoning": "Small orange curved strip fragment (likely part of pumpkin/carriage); isolated and incomplete, not educational by itself.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg008009_im010",
+      "reasoning": "Small brown curved strip fragment; incomplete cropped element without context or instructional content.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg008009_im012",
+      "reasoning": "Decorative flourish line element (same style as im004) used as ornamentation; not conveying a specific concept.",
+      "is_meaningful": false
+    },
+    {
+      "image_id": "pg008009_im013",
+      "reasoning": "Full illustrated scene with multiple characters and objects (fairy, Cinderella, pumpkin, landscape) that supports the story content; complete and detailed educational illustration for reading context.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg008009_im016",
+      "reasoning": "Full illustrated scene showing transformation (carriage, fairy, Cinderella, background) with detailed elements; meaningful as narrative/reading-support illustration.",
+      "is_meaningful": true
+    }
+  ]
+}

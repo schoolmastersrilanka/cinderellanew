@@ -1,0 +1,19 @@
+{
+  "reasoning": "The page states that soon after, she married the Prince and this made the whole Court very happy. A comprehension question should check understanding of the Court’s reaction.",
+  "question": "How did the whole Court feel when she married the Prince?",
+  "options": [
+    {
+      "text": "1) Angry",
+      "explanation": "❌ Not correct. The story says the Court felt great happiness, not anger."
+    },
+    {
+      "text": "2) Worried",
+      "explanation": "❌ Not correct. The Court was not worried; they were very pleased about the marriage."
+    },
+    {
+      "text": "3) Happy",
+      "explanation": "✅ Correct! The page says it was to the intense gratification of the whole Court, meaning they were very happy."
+    }
+  ],
+  "answer_index": 2
+}

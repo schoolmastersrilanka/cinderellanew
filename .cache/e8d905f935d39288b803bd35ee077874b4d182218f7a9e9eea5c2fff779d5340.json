@@ -1,0 +1,19 @@
+{
+  "reasoning": "This spread is a narrative reading section (Cinderella story) with two separate illustrations and paragraph text; no questions or activity structure. Therefore the best fit is text_and_images. Include all text groups and both educational images. Background is predominantly light sky/land colors; main text is black in light text boxes. Page numbers 10 and 11 are visible; for a single section spanning the spread, set page_number to null.",
+  "sections": [
+    {
+      "section_type": "text_and_images",
+      "part_ids": [
+        "pg010011_gp001",
+        "pg010011_gp002",
+        "pg010011_gp003",
+        "pg010011_gp004",
+        "pg010011_im013",
+        "pg010011_im015"
+      ],
+      "background_color": "#a9d6f5",
+      "text_color": "#000000",
+      "page_number": null
+    }
+  ]
+}

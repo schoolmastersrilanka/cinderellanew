@@ -1,0 +1,16 @@
+{
+  "images": [
+    {
+      "image_id": "pg012013_im003",
+      "reasoning": "The extracted image is a single full-page illustration (Cinderella scene) with an integrated text bubble area at the top. All elements share one continuous background and are not arranged as separate panels or independent figures separated by gutters/whitespace.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg012013_im005",
+      "reasoning": "This is another single full-page illustration with a continuous background and a single integrated text bubble area. There are no distinct standalone sub-images laid out in a grid/sequence; the characters and objects are part of one cohesive scene.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "image_id": "pg018019_im003",
+      "reasoning": "The image is a detailed illustration with multiple characters in a room setting (window, door, fireplace) that conveys a narrative scene from the story. It contains complete, distinct visual elements and is not a decorative fragment or background-only crop.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg018019_im005",
+      "reasoning": "The image shows a full character (girl in dress) in an interior scene with clear contextual objects (window, door, fireplace). It is a complete, coherent illustration that contributes to the story’s content rather than being an empty or purely decorative element.",
+      "is_meaningful": true
+    }
+  ]
+}

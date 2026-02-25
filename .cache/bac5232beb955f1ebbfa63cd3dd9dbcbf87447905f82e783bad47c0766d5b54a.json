@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "image_id": "pg020021_im003",
+      "reasoning": "A complete, detailed illustration showing Cinderella dancing with the prince in a castle hallway (arches, banners, windows). It conveys story/scene content and is not just decorative cropping.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg020021_im004",
+      "reasoning": "A detailed illustration featuring Cinderella and a large clock (showing time), with clear scene elements (stairs/wall) and a text box area. The clock/time concept is central to the narrative and visually informative.",
+      "is_meaningful": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "images": [
+    {
+      "image_id": "pg022023_im003",
+      "reasoning": "The extracted image is a single illustration (Cinderella scene) with one unified background and a large text bubble area; elements are part of one cohesive composition, not multiple standalone figures arranged in a grid/column.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg022023_im004",
+      "reasoning": "The extracted image is a single illustration (Prince with slipper in same ballroom/staircase setting) with a large text bubble area. There are no distinct, separable sub-images—just one cohesive scene.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

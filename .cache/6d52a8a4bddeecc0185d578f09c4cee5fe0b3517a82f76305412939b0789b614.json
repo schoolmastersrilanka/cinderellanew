@@ -1,0 +1,16 @@
+{
+  "images": [
+    {
+      "image_id": "pg002003_im003",
+      "reasoning": "This extracted image is a single cohesive illustration (family in front of a house with surrounding scenery). The elements are part of one unified scene with no clear gutters/whitespace boundaries indicating separate standalone figures to split.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg002003_im006",
+      "reasoning": "This extracted image is a single cohesive illustration (interior scene with characters, furniture, wall clock, and a speech bubble area). All components belong to one continuous scene; there are no distinct separable sub-images arranged in a grid/row/column with clear gutters.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

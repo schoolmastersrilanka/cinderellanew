@@ -1,0 +1,14 @@
+{
+  "captions": [
+    {
+      "image_id": "pg002003_im003",
+      "reasoning": "The image shows a happy family standing outdoors in front of their home: a mother, father, and their young daughter, with trees and farm items nearby. A concise caption should name the group and setting.",
+      "caption": "A mother and father stand smiling with their little daughter in front of their country house and trees."
+    },
+    {
+      "image_id": "pg002003_im006",
+      "reasoning": "The image shows an unhappy indoor scene: a stern stepmother in a grand red-and-yellow dress stands beside two upset girls, one holding a doll, with a cupboard, window, and wall clock in the room. The caption should convey the tense mood and key elements.",
+      "caption": "A stern stepmother stands beside her two sulky daughters indoors, with one clutching a doll near a cupboard and a wall clock."
+    }
+  ]
+}

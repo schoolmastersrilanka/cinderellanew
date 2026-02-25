@@ -1,0 +1,16 @@
+{
+  "images": [
+    {
+      "image_id": "pg010011_im013",
+      "reasoning": "The extracted image is a single cohesive illustration (fairy godmother scene) with an integrated text box area at the top. All elements share one continuous background and are not arranged as separate standalone panels; there are no clear gutters/whitespace boundaries indicating multiple independent figures.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg010011_im015",
+      "reasoning": "The extracted image is a single cohesive illustration (coach and footmen scene) with an integrated text box area at the top-right. The characters, carriage, and background form one unified scene without separable sub-figures or panel divisions.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

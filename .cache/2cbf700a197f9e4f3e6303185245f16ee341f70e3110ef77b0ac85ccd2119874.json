@@ -1,0 +1,117 @@
+{
+  "reasoning": "The image is a two-page spread showing page 16 (left) and part/all of page 17 (right). I extracted all visible text, including story text in speech-boxes, footer credits, website, and page numbers. I also included the small 'PUBLIC DOMAIN' label in the footer icons. No other overlay text appears on the illustrations besides the clock numerals, which are also visible text.",
+  "groups": [
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "While seated, Cinderella heard the clock strike three-quarters past eleven."
+        },
+        {
+          "text_type": "section_text",
+          "text": "She rose to leave, the Prince pressing her to accept an invitation for the ball on the following evening."
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "On reaching home, her godmother praised her for being so punctual, and agreed to let her go to the next night’s ball."
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "footer_text",
+          "text": "PUBLIC DOMAIN"
+        },
+        {
+          "text_type": "footer_text",
+          "text": "Illustrated by Salma Gull"
+        },
+        {
+          "text_type": "page_number",
+          "text": "Page 16"
+        },
+        {
+          "text_type": "footer_text",
+          "text": "www.abbythepup.com"
+        },
+        {
+          "text_type": "footer_text",
+          "text": "PUBLIC DOMAIN"
+        },
+        {
+          "text_type": "footer_text",
+          "text": "Illustrated by Salma Gull"
+        },
+        {
+          "text_type": "page_number",
+          "text": "Page 17"
+        },
+        {
+          "text_type": "footer_text",
+          "text": "www.abbythepup.com"
+        }
+      ]
+    },
+    {
+      "group_type": "list",
+      "texts": [
+        {
+          "text_type": "image_overlay",
+          "text": "12"
+        },
+        {
+          "text_type": "image_overlay",
+          "text": "11"
+        },
+        {
+          "text_type": "image_overlay",
+          "text": "10"
+        },
+        {
+          "text_type": "image_overlay",
+          "text": "9"
+        },
+        {
+          "text_type": "image_overlay",
+          "text": "8"
+        },
+        {
+          "text_type": "image_overlay",
+          "text": "7"
+        },
+        {
+          "text_type": "image_overlay",
+          "text": "6"
+        },
+        {
+          "text_type": "image_overlay",
+          "text": "5"
+        },
+        {
+          "text_type": "image_overlay",
+          "text": "4"
+        },
+        {
+          "text_type": "image_overlay",
+          "text": "3"
+        },
+        {
+          "text_type": "image_overlay",
+          "text": "2"
+        },
+        {
+          "text_type": "image_overlay",
+          "text": "1"
+        }
+      ]
+    }
+  ]
+}

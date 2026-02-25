@@ -1,0 +1,17 @@
+{
+  "reasoning": "The spread is a narrative reading excerpt from Cinderella with paragraph text and accompanying character illustrations; it is not an activity or front/back matter. There are multiple illustrations, so the best fit is a text-and-images section. Include the copyright/illustration credit line as part of the same section. Page number visible on the spread (18 and 19), so use the first/left page number 18.",
+  "sections": [
+    {
+      "section_type": "text_and_images",
+      "part_ids": [
+        "pg018019_gp001",
+        "pg018019_gp002",
+        "pg018019_im003",
+        "pg018019_im005"
+      ],
+      "background_color": "#7f6d61",
+      "text_color": "#000000",
+      "page_number": 18
+    }
+  ]
+}

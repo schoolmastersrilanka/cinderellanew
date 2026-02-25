@@ -1,0 +1,16 @@
+{
+  "images": [
+    {
+      "image_id": "pg020021_im003",
+      "reasoning": "The extracted image shows a single cohesive illustration (Cinderella and the prince dancing in a ballroom hallway). All elements share the same perspective/background and are not separated by gutters/whitespace into independent figures.",
+      "needs_segmentation": false,
+      "segments": []
+    },
+    {
+      "image_id": "pg020021_im004",
+      "reasoning": "This extracted image is one cohesive scene: Cinderella standing beside a large clock with a text box area, all integrated into one illustration with a continuous background. There are no distinct, separable sub-images arranged in a grid/row/column; the clock, character, and text panel are components of one figure.",
+      "needs_segmentation": false,
+      "segments": []
+    }
+  ]
+}

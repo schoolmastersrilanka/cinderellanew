@@ -1,0 +1,705 @@
+{
+  "reasoning": "Selected story words that are likely unfamiliar or useful for learners (character traits, magical items, roles at court, and formal-event vocabulary). Kept definitions simple and included common variants.",
+  "items": [
+    {
+      "word": "dutiful",
+      "definition": "doing what you should do, especially obeying and helping your family",
+      "variations": [
+        "dutiful"
+      ],
+      "emojis": [
+        "👨‍👩‍👧",
+        "✅"
+      ]
+    },
+    {
+      "word": "grief",
+      "definition": "a very deep sadness, especially after someone dies",
+      "variations": [
+        "grief"
+      ],
+      "emojis": [
+        "😢",
+        "🖤"
+      ]
+    },
+    {
+      "word": "haughty",
+      "definition": "acting as if you are better than other people; too proud",
+      "variations": [
+        "haughty"
+      ],
+      "emojis": [
+        "😤",
+        "👑"
+      ]
+    },
+    {
+      "word": "disagreeable",
+      "definition": "not pleasant; not kind or friendly",
+      "variations": [
+        "disagreeable"
+      ],
+      "emojis": [
+        "🙁",
+        "🚫"
+      ]
+    },
+    {
+      "word": "bore (bore troubles)",
+      "definition": "to face something difficult and keep going without giving up",
+      "variations": [
+        "bear",
+        "bears",
+        "bore",
+        "borne",
+        "bearing"
+      ],
+      "emojis": [
+        "💪",
+        "😣"
+      ]
+    },
+    {
+      "word": "patience",
+      "definition": "staying calm and able to wait or handle problems without getting angry",
+      "variations": [
+        "patience",
+        "patient"
+      ],
+      "emojis": [
+        "🧘",
+        "⏳"
+      ]
+    },
+    {
+      "word": "toil",
+      "definition": "very hard work",
+      "variations": [
+        "toil",
+        "toiled",
+        "toiling"
+      ],
+      "emojis": [
+        "🧹",
+        "💦"
+      ]
+    },
+    {
+      "word": "coach",
+      "definition": "a large carriage pulled by horses, used for travelling",
+      "variations": [
+        "coach",
+        "coaches"
+      ],
+      "emojis": [
+        "🐴",
+        "🛞"
+      ]
+    },
+    {
+      "word": "out of sight",
+      "definition": "not able to be seen anymore",
+      "variations": [
+        "out of sight"
+      ],
+      "emojis": [
+        "👀",
+        "🌫️"
+      ]
+    },
+    {
+      "word": "bitterly",
+      "definition": "in a very sad or strong way (for example, crying a lot)",
+      "variations": [
+        "bitterly"
+      ],
+      "emojis": [
+        "😭",
+        "💔"
+      ]
+    },
+    {
+      "word": "sobbing",
+      "definition": "crying with sudden breaths and sounds",
+      "variations": [
+        "sob",
+        "sobs",
+        "sobbed",
+        "sobbing"
+      ],
+      "emojis": [
+        "😭",
+        "💧"
+      ]
+    },
+    {
+      "word": "godmother",
+      "definition": "a woman chosen to care for and guide a child, especially in a Christian ceremony",
+      "variations": [
+        "godmother",
+        "godmothers"
+      ],
+      "emojis": [
+        "👩",
+        "🤝"
+      ]
+    },
+    {
+      "word": "fairy",
+      "definition": "a small magical being in stories",
+      "variations": [
+        "fairy",
+        "fairies"
+      ],
+      "emojis": [
+        "🧚",
+        "✨"
+      ]
+    },
+    {
+      "word": "cheer (cheer you up)",
+      "definition": "to make someone feel happier",
+      "variations": [
+        "cheer",
+        "cheers",
+        "cheered",
+        "cheering",
+        "cheer up",
+        "cheered up",
+        "cheering up"
+      ],
+      "emojis": [
+        "😊",
+        "🎈"
+      ]
+    },
+    {
+      "word": "bid (as I bid you)",
+      "definition": "to tell someone to do something",
+      "variations": [
+        "bid",
+        "bids",
+        "bade",
+        "bidden",
+        "bidding"
+      ],
+      "emojis": [
+        "🗣️",
+        "👉"
+      ]
+    },
+    {
+      "word": "pumpkin",
+      "definition": "a large, round orange vegetable",
+      "variations": [
+        "pumpkin",
+        "pumpkins"
+      ],
+      "emojis": [
+        "🎃",
+        "🥣"
+      ]
+    },
+    {
+      "word": "scooped (out)",
+      "definition": "took out the inside using a spoon or similar tool",
+      "variations": [
+        "scoop",
+        "scoops",
+        "scooped",
+        "scooping"
+      ],
+      "emojis": [
+        "🥄",
+        "🫙"
+      ]
+    },
+    {
+      "word": "wand",
+      "definition": "a thin stick used for magic in stories",
+      "variations": [
+        "wand",
+        "wands"
+      ],
+      "emojis": [
+        "🪄",
+        "✨"
+      ]
+    },
+    {
+      "word": "mouse-trap",
+      "definition": "a device used to catch mice",
+      "variations": [
+        "mouse-trap",
+        "mouse-traps"
+      ],
+      "emojis": [
+        "🐭",
+        "🪤"
+      ]
+    },
+    {
+      "word": "tapped",
+      "definition": "touched lightly and quickly",
+      "variations": [
+        "tap",
+        "taps",
+        "tapped",
+        "tapping"
+      ],
+      "emojis": [
+        "👆",
+        "🔔"
+      ]
+    },
+    {
+      "word": "rat-trap",
+      "definition": "a device used to catch rats",
+      "variations": [
+        "rat-trap",
+        "rat-traps"
+      ],
+      "emojis": [
+        "🐀",
+        "🪤"
+      ]
+    },
+    {
+      "word": "coachman",
+      "definition": "a person who drives a horse-drawn coach",
+      "variations": [
+        "coachman",
+        "coachmen"
+      ],
+      "emojis": [
+        "🐴",
+        "🧑‍✈️"
+      ]
+    },
+    {
+      "word": "postilion",
+      "definition": "a person who rides one of the horses to guide a coach",
+      "variations": [
+        "postilion",
+        "postilions"
+      ],
+      "emojis": [
+        "🐴",
+        "🧑‍✈️"
+      ]
+    },
+    {
+      "word": "half-a-dozen",
+      "definition": "six",
+      "variations": [
+        "half-a-dozen"
+      ],
+      "emojis": [
+        "6️⃣",
+        "🔢"
+      ]
+    },
+    {
+      "word": "lizard",
+      "definition": "a small reptile with a long body and tail",
+      "variations": [
+        "lizard",
+        "lizards"
+      ],
+      "emojis": [
+        "🦎",
+        "🌿"
+      ]
+    },
+    {
+      "word": "footman",
+      "definition": "a male servant who works in a rich person’s house or travels with them",
+      "variations": [
+        "footman",
+        "footmen"
+      ],
+      "emojis": [
+        "🧑‍💼",
+        "🏰"
+      ]
+    },
+    {
+      "word": "livery",
+      "definition": "special uniform clothing worn by servants",
+      "variations": [
+        "livery",
+        "liveries"
+      ],
+      "emojis": [
+        "👔",
+        "🎽"
+      ]
+    },
+    {
+      "word": "worn-out",
+      "definition": "old and damaged from being used a lot",
+      "variations": [
+        "worn-out",
+        "worn out"
+      ],
+      "emojis": [
+        "👕",
+        "🕳️"
+      ]
+    },
+    {
+      "word": "ball-dress",
+      "definition": "a very fancy dress worn to a ball (a formal dance)",
+      "variations": [
+        "ball-dress",
+        "ball-dresses",
+        "ball dress",
+        "ball dresses"
+      ],
+      "emojis": [
+        "👗",
+        "✨"
+      ]
+    },
+    {
+      "word": "embroidered",
+      "definition": "decorated with patterns sewn using thread",
+      "variations": [
+        "embroider",
+        "embroidered",
+        "embroidering"
+      ],
+      "emojis": [
+        "🧵",
+        "🪡"
+      ]
+    },
+    {
+      "word": "pearls",
+      "definition": "small, round, white jewels from oysters, used in jewellery",
+      "variations": [
+        "pearl",
+        "pearls"
+      ],
+      "emojis": [
+        "🦪",
+        "📿"
+      ]
+    },
+    {
+      "word": "slippers",
+      "definition": "light shoes that are easy to slip on",
+      "variations": [
+        "slipper",
+        "slippers"
+      ],
+      "emojis": [
+        "👠",
+        "👞"
+      ]
+    },
+    {
+      "word": "delicate",
+      "definition": "easy to break or damage; very fine and gentle",
+      "variations": [
+        "delicate",
+        "delicately"
+      ],
+      "emojis": [
+        "🕸️",
+        "🤏"
+      ]
+    },
+    {
+      "word": "spun-glass",
+      "definition": "very thin glass threads used to make fine, fragile things",
+      "variations": [
+        "spun-glass",
+        "spun glass"
+      ],
+      "emojis": [
+        "🧵",
+        "🪞"
+      ]
+    },
+    {
+      "word": "attired",
+      "definition": "dressed in particular clothes",
+      "variations": [
+        "attire",
+        "attired"
+      ],
+      "emojis": [
+        "👗",
+        "🧥"
+      ]
+    },
+    {
+      "word": "splendid",
+      "definition": "very impressive and beautiful",
+      "variations": [
+        "splendid"
+      ],
+      "emojis": [
+        "✨",
+        "🤩"
+      ]
+    },
+    {
+      "word": "caution",
+      "definition": "a warning to be careful",
+      "variations": [
+        "caution",
+        "cautions"
+      ],
+      "emojis": [
+        "⚠️",
+        "👀"
+      ]
+    },
+    {
+      "word": "arrival",
+      "definition": "the time when someone reaches a place",
+      "variations": [
+        "arrival",
+        "arrivals"
+      ],
+      "emojis": [
+        "📍",
+        "🚪"
+      ]
+    },
+    {
+      "word": "wonder",
+      "definition": "a feeling of surprise and admiration",
+      "variations": [
+        "wonder",
+        "wonders"
+      ],
+      "emojis": [
+        "😮",
+        "✨"
+      ]
+    },
+    {
+      "word": "gallant",
+      "definition": "brave and polite, especially to women",
+      "variations": [
+        "gallant"
+      ],
+      "emojis": [
+        "🤵",
+        "🎩"
+      ]
+    },
+    {
+      "word": "courteous",
+      "definition": "very polite and respectful",
+      "variations": [
+        "courteous",
+        "courteously"
+      ],
+      "emojis": [
+        "🙏",
+        "🤝"
+      ]
+    },
+    {
+      "word": "ballroom",
+      "definition": "a large room for dancing at a formal event",
+      "variations": [
+        "ballroom",
+        "ballrooms"
+      ],
+      "emojis": [
+        "💃",
+        "🏛️"
+      ]
+    },
+    {
+      "word": "enchanted",
+      "definition": "filled with delight or wonder; in stories, also under magic",
+      "variations": [
+        "enchant",
+        "enchants",
+        "enchanted",
+        "enchanting"
+      ],
+      "emojis": [
+        "✨",
+        "😍"
+      ]
+    },
+    {
+      "word": "conducted",
+      "definition": "led or guided someone to a place",
+      "variations": [
+        "conduct",
+        "conducts",
+        "conducted",
+        "conducting"
+      ],
+      "emojis": [
+        "🚶",
+        "👉"
+      ]
+    },
+    {
+      "word": "supper",
+      "definition": "an evening meal",
+      "variations": [
+        "supper",
+        "suppers"
+      ],
+      "emojis": [
+        "🍽️",
+        "🌙"
+      ]
+    },
+    {
+      "word": "occupied",
+      "definition": "busy doing something",
+      "variations": [
+        "occupy",
+        "occupies",
+        "occupied",
+        "occupying"
+      ],
+      "emojis": [
+        "📌",
+        "⏳"
+      ]
+    },
+    {
+      "word": "partake",
+      "definition": "to take part in or eat/drink some of something",
+      "variations": [
+        "partake",
+        "partakes",
+        "partook",
+        "partaken",
+        "partaking"
+      ],
+      "emojis": [
+        "🍽️",
+        "🥤"
+      ]
+    },
+    {
+      "word": "pressing (her to accept)",
+      "definition": "strongly asking or urging someone",
+      "variations": [
+        "press",
+        "presses",
+        "pressed",
+        "pressing"
+      ],
+      "emojis": [
+        "🗣️",
+        "➡️"
+      ]
+    },
+    {
+      "word": "accept",
+      "definition": "to say yes to something that is offered",
+      "variations": [
+        "accept",
+        "accepts",
+        "accepted",
+        "accepting"
+      ],
+      "emojis": [
+        "✅",
+        "🤝"
+      ]
+    },
+    {
+      "word": "invitation",
+      "definition": "a request asking someone to come to an event",
+      "variations": [
+        "invitation",
+        "invitations"
+      ],
+      "emojis": [
+        "💌",
+        "📩"
+      ]
+    },
+    {
+      "word": "following (evening)",
+      "definition": "the next one after this",
+      "variations": [
+        "follow",
+        "follows",
+        "followed",
+        "following"
+      ],
+      "emojis": [
+        "➡️",
+        "📅"
+      ]
+    },
+    {
+      "word": "punctual",
+      "definition": "on time; not late",
+      "variations": [
+        "punctual",
+        "punctually"
+      ],
+      "emojis": [
+        "⏰",
+        "✅"
+      ]
+    },
+    {
+      "word": "pity",
+      "definition": "feeling sorry for someone who is suffering",
+      "variations": [
+        "pity",
+        "pitied"
+      ],
+      "emojis": [
+        "🥺",
+        "❤️"
+      ]
+    },
+    {
+      "word": "teased",
+      "definition": "made fun of someone or annoyed them",
+      "variations": [
+        "tease",
+        "teases",
+        "teased",
+        "teasing"
+      ],
+      "emojis": [
+        "😝",
+        "🙄"
+      ]
+    },
+    {
+      "word": "glowing (accounts)",
+      "definition": "full of praise and excitement",
+      "variations": [
+        "glowing",
+        "glow"
+      ],
+      "emojis": [
+        "🌟",
+        "🗣️"
+      ]
+    },
+    {
+      "word": "particularly",
+      "definition": "especially; more than others",
+      "variations": [
+        "particularly"
+      ],
+      "emojis": [
+        "🔍",
+        "⭐"
+      ]
+    }
+  ]
+}

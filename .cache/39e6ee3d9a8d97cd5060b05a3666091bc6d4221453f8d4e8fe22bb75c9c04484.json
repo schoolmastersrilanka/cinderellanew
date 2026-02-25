@@ -1,0 +1,73 @@
+{
+  "reasoning": "The image is a two-page spread showing Page 14 (left) and Page 15 (right). I extracted all visible text in reading order, including the story text in speech bubbles and the footer credits/website/page numbers on both pages, plus the small 'PUBLIC DOMAIN' label next to the icon.",
+  "groups": [
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "When Cinderella was thus attired,"
+        },
+        {
+          "text_type": "section_text",
+          "text": "her godmother made her get into her splendid coach, giving her a caution to leave the ball before the clock struck twelve."
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "book_metadata",
+          "text": "PUBLIC DOMAIN"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "Illustrated by Salma Gull"
+        },
+        {
+          "text_type": "footer_text",
+          "text": "Page 14"
+        },
+        {
+          "text_type": "footer_text",
+          "text": "www.abbythepup.com"
+        }
+      ]
+    },
+    {
+      "group_type": "paragraph",
+      "texts": [
+        {
+          "text_type": "section_text",
+          "text": "On her arrival, her beauty struck everybody with wonder."
+        },
+        {
+          "text_type": "section_text",
+          "text": "The gallant Prince gave her a courteous welcome, and led her into the ballroom and the King and Queen were as much enchanted with her, as the Prince conducted her to the supper table, and was too much occupied in waiting upon her to partake of anything himself."
+        }
+      ]
+    },
+    {
+      "group_type": "other",
+      "texts": [
+        {
+          "text_type": "book_metadata",
+          "text": "PUBLIC DOMAIN"
+        },
+        {
+          "text_type": "book_metadata",
+          "text": "Illustrated by Salma Gull"
+        },
+        {
+          "text_type": "footer_text",
+          "text": "Page 15"
+        },
+        {
+          "text_type": "footer_text",
+          "text": "www.abbythepup.com"
+        }
+      ]
+    }
+  ]
+}

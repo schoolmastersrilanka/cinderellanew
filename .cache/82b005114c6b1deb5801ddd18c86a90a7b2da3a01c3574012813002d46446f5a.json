@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "image_id": "pg022023_im003",
+      "reasoning": "The image is a complete illustrated scene from a storybook/textbook page: a character (princess/Cinderella-like) in a detailed dress, a glass slipper, and a palace interior background with windows and floor perspective lines. It conveys narrative context and is not just decorative fragments or text-only content.",
+      "is_meaningful": true
+    },
+    {
+      "image_id": "pg022023_im004",
+      "reasoning": "This is a complete illustration showing a prince-like character kneeling and holding a glass slipper within a palace interior setting. The scene has distinct characters and objects and supports the story’s meaning, not an empty template or background-only crop.",
+      "is_meaningful": true
+    }
+  ]
+}
